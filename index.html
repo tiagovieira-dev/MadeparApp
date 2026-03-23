@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Madepar - Controle de Estoque</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌲 Madepar</h1>
+  <p>Controle de Estoque</p>
+</header>
+
+<main>
+
+  <!-- DASHBOARD -->
+  <section class="dashboard">
+    <div class="card">
+      <h2 id="totalProdutos">0</h2>
+      <p>Produtos</p>
+    </div>
+    <div class="card">
+      <h2 id="totalEstoque">0</h2>
+      <p>Total em Estoque</p>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section class="form-section">
+    <h2>Adicionar Produto</h2>
+    <input type="text" id="nome" placeholder="Nome do produto">
+    <input type="number" id="quantidade" placeholder="Quantidade">
+    <input type="number" id="preco" placeholder="Preço (R$)">
+    <button onclick="adicionarProduto()">Adicionar</button>
+  </section>
+
+  <!-- LISTA -->
+  <section class="lista">
+    <h2>Estoque</h2>
+    <ul id="listaProdutos"></ul>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
